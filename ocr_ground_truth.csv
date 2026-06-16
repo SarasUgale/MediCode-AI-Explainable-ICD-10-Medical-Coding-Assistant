@@ -1,0 +1,14 @@
+image,true_icd
+gonorrhea.png,A54.00
+gastritis.png,K29.00
+gingivitis.png,K05.0
+asthma.png,J45.909
+syphilitic_endocarditis.png,A52.03
+trichomoniasis.png,A59.9
+plantar_wart.png,B07.0
+blastomycosis.png,B40.7
+basal_cell_carcinoma.png,C44.1192
+marker_chromosomes.png,Q92.6
+Diabetes mellitus,O24
+Hypertension,P29.2
+Migraine,R11.15
